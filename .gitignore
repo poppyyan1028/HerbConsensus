@@ -1,0 +1,25 @@
+# Course inputs, private predictions and generated files
+/data/
+/runs/
+/models/
+/outputs/
+*.csv
+*.npz
+*.parquet
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.log
+.env*
+.venv*/
+.conda/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

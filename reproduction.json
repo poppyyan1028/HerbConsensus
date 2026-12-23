@@ -1,0 +1,88 @@
+{
+  "metric": "macro F1@5 over records",
+  "reported_scores": {
+    "literal": 0.20743238438365294,
+    "selective_multi": 0.21225618492766965,
+    "consensus": 0.2130243412211652
+  },
+  "predictions": {
+    "literal": {
+      "sha256": "0d54f76c4ec236627249b50a866b92d2b9fdde40b338c70db8b010ecf63a809e",
+      "matches_reference": true,
+      "changed": 0,
+      "single": 0,
+      "combos": 0
+    },
+    "selective_multi": {
+      "sha256": "f773ebf5b28362f41dcb4259a5dd0a3697d270f45f9d4362005e9b0e42f78a43",
+      "matches_reference": true,
+      "changed": 897,
+      "single": 0,
+      "combos": 521
+    },
+    "consensus": {
+      "sha256": "fd2097cccb087f99d4fb6ffeb5e7b89dbc4a2c74ef99362be608fbae5378695f",
+      "matches_reference": true,
+      "changed": 1153,
+      "single": 256,
+      "combos": 544
+    }
+  },
+  "validation_gain_over_literal": {
+    "literal": {
+      "all": 0.0,
+      "exact": 0.0,
+      "partial": 0.0,
+      "multiple": 0.0,
+      "single": 0.0,
+      "rare": 0.0,
+      "positive_folds": 0,
+      "course_holdout": 0.0
+    },
+    "selective_multi": {
+      "all": 0.004775124602019787,
+      "exact": 0.005231309837351243,
+      "partial": 0.003583948224938164,
+      "multiple": 0.009594208716104427,
+      "single": 0.0,
+      "rare": 0.0055612002809842425,
+      "positive_folds": 29,
+      "course_holdout": 0.00012386984599288553
+    },
+    "consensus": {
+      "all": 0.008565202821046114,
+      "exact": 0.009953099768608809,
+      "partial": 0.004941169366550942,
+      "multiple": 0.009594208716104427,
+      "single": 0.007545583415776491,
+      "rare": 0.00997472864886125,
+      "positive_folds": 30,
+      "course_holdout": -0.000827191339340061
+    }
+  },
+  "input_sha256": {
+    "data/course/items.csv": "33dfa5ac8db3ee3de672a4a602d00d7d24e0c378265004dd30fbd60513ff77db",
+    "data/course/symptoms.csv": "35bfa881cce8409b5922afc1804015269928c3cf84673b6620b1b4f0fe6f1141",
+    "data/course/test.csv": "5af1c1621e7c8547a0e2a513fc3d57a21ffdf9f6dc9423158540028e087439dc",
+    "data/course/train_interactions.csv": "bd5f46e52877b32c3ea540bb666f3c51bec4490f9c3b5314a610a7418838d40c",
+    "data/course/user_features.csv": "71d69954b96f8b3463e7fbc58b12d3b8ed460301be7d27677c846f22c5a52b7c",
+    "data/external/metadata.parquet": "76b84d1e3f90752bf92db9f59bdda2f74abf58029e80964a7d8f55180495bcd3",
+    "data/features/bge_large_herb.npz": "55742ad433bc7f1e0f1d864701bf1ac632167b63a61075881d0856aa6e2b41f1",
+    "data/features/bge_large_symptom.npz": "ee9744120b57b3176c5cd5b3c0d4699983a5d466f807364e592a95870b98c38f",
+    "data/features/herb_bge.npz": "d2f535db59b855908cb545b2a3c260715b61101bcb7ed085bae06a849bbb5343",
+    "data/features/symptom_bge.npz": "48a060c89bb0724b373f28eb75e80c5392d20f474c3d11aa6ab01f8c42501053",
+    "data/leaflets.npz": "6912623d8d9dde6c9ac11208f466d489db9fbc1e0b4f9a61bc73eedc1f73081b",
+    "data/reference/champ3.npz": "98f261ff54eda5da9f5310f36a921c3cc454aeef173ea00fac6dc6f72200a85d",
+    "data/reference/extra5.npz": "d1e9abe889c819464be5da92cb0f70fde2d5500899ea4e235e0c2f5c2b70928f",
+    "data/reference/holdout.npz": "e45d97bd3fca549d22e3f470904390b522059271eeb026d9566658a93acff86f",
+    "data/reference/student.npz": "75fb74504f802e94ba069a563f28791abeb1374e69c1a6a189a1f150e637e2cb"
+  },
+  "encoder_sha256": {
+    "config.json": "2d4f53504b43a856f982dad647835c0ae98f91a73c8ff0db95ab89e3e4806fa9",
+    "model.safetensors": "74541fa3bddf35c2ed35a7c21542776fb830cde7d372dbe05ca42aa70f2bf904",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "7dfbf1966ebf99d471c3796e9b457329d2b2182b817e144f1e904b957745c839",
+    "tokenizer_config.json": "e1790949631401af1bfb6c9c7aeec7fcf612e274d73579d99f704faea40c8ba7",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  }
+}
